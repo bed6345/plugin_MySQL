@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endstone-data-sync"
+version = "1.0.0"
+description = "ระบบซิงค์ข้อมูลผู้เล่นข้ามเซิร์ฟเวอร์แบบกันของก๊อปและของหายสำหรับ Endstone Minecraft Bedrock"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0"
+]
+
+[project.entry-points."endstone"]
+# กฎ entry point: key = ชื่อ project ตัด "endstone-" ออก = "data-sync"
+# value = "{package}:{class}"
+data-sync = "endstone_data_sync:DataSyncPlugin"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# รวมไฟล์ config.toml (default config) เข้าไปใน wheel ด้วย ไม่งั้น save_default_config() จะพัง
+endstone_data_sync = ["config.toml"]

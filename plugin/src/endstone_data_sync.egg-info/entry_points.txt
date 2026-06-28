@@ -1,0 +1,2 @@
+[endstone]
+data-sync = endstone_data_sync:DataSyncPlugin

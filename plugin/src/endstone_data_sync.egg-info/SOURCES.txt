@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/endstone_data_sync/__init__.py
+src/endstone_data_sync/config.toml
+src/endstone_data_sync/listener.py
+src/endstone_data_sync/plugin.py
+src/endstone_data_sync/sync_manager.py
+src/endstone_data_sync.egg-info/PKG-INFO
+src/endstone_data_sync.egg-info/SOURCES.txt
+src/endstone_data_sync.egg-info/dependency_links.txt
+src/endstone_data_sync.egg-info/entry_points.txt
+src/endstone_data_sync.egg-info/requires.txt
+src/endstone_data_sync.egg-info/top_level.txt
